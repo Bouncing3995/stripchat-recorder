@@ -34,7 +34,7 @@ Stripchat Recorder is an automated system that:
 - Modern web dashboard
 
 **Price:** 99 USDT  
-**Contact:** t.me/mrishomy  
+**Contact:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. All rights reserved.
 
 ---
@@ -44,19 +44,19 @@ Stripchat Recorder is an automated system that:
 https://vimeo.com/1135794841
 
 Stripchat Recorder:
-- Canlı yayın başlangıcını algılar, kaydı başlatır
-- Yayın bitince kaydı durdurur
+- Canlı yayını algılar ve kaydı başlatır
+- Yayın bittiğinde kaydı durdurur
 - FFmpeg ile video işleme
-- Thumbnail oluşturma
+- Thumbnail üretimi
 - Google Drive yükleme
-- Çoklu yayıncı yönetimi
+- Çoklu yayıncı desteği
 - Akıllı dosya boyutu temelli kayıt kontrolü
 - PostgreSQL entegrasyonu
 - Yedekleme / geri yükleme
-- Modern web arayüzü
+- Modern web dashboard
 
 **Fiyat:** 99 USDT  
-**İletişim:** t.me/mrishomy  
+**İletişim:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. Tüm hakları saklıdır.
 
 ---
@@ -66,19 +66,19 @@ Stripchat Recorder:
 https://vimeo.com/1135794841
 
 Stripchat Recorder:
-- Detecta transmisión en vivo
-- Inicia/detiene grabación automáticamente
+- Detecta estado en vivo
+- Inicia/detiene grabación
 - Procesa videos con FFmpeg
-- Miniaturas automáticas
-- Carga a Google Drive
+- Miniaturas
+- Sube a Google Drive
 - Multi-streamer
-- Control inteligente por tamaño de archivo
+- Control por tamaño de archivo
 - PostgreSQL
 - Backup / restaurar
 - Panel web moderno
 
 **Precio:** 99 USDT  
-**Contacto:** t.me/mrishomy  
+**Contacto:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. Todos los derechos reservados.
 
 ---
@@ -94,13 +94,13 @@ Stripchat Recorder :
 - Miniatures
 - Upload Google Drive
 - Multi-streamer
-- Contrôle intelligent par taille
+- Contrôle intelligent
 - PostgreSQL
 - Sauvegarde / restauration
 - Dashboard moderne
 
 **Prix :** 99 USDT  
-**Contact :** t.me/mrishomy  
+**Contact :** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. Tous droits réservés.
 
 ---
@@ -110,19 +110,19 @@ Stripchat Recorder :
 https://vimeo.com/1135794841
 
 Stripchat Recorder:
-- Erkennt Livestream
+- Erkennt Livestreams
 - Startet/stoppt Aufnahme
-- FFmpeg-Videobearbeitung
+- FFmpeg Verarbeitung
 - Thumbnails
 - Google Drive
 - Multi-Streamer
-- Intelligente Dateigrößen-Kontrolle
+- Intelligente Dateigrößenkontrolle
 - PostgreSQL
 - Backup / Restore
-- Modernes Web-Dashboard
+- Modernes Dashboard
 
 **Preis:** 99 USDT  
-**Kontakt:** t.me/mrishomy  
+**Kontakt:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. Alle Rechte vorbehalten.
 
 ---
@@ -132,19 +132,19 @@ Stripchat Recorder:
 https://vimeo.com/1135794841
 
 Stripchat Recorder:
-- Определяет старт трансляции
-- Авто запись / остановка
-- FFmpeg обработка
+- Определяет начало стрима
+- Записывает / останавливает
+- FFmpeg
 - Превью
 - Google Drive
 - Несколько стримеров
-- Умный контроль размера
+- Контроль размера
 - PostgreSQL
-- Бэкап / восстановление
+- Резерв / восстановление
 - Современная панель
 
 **Цена:** 99 USDT  
-**Контакт:** t.me/mrishomy  
+**Контакт:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. Все права защищены.
 
 ---
@@ -155,18 +155,18 @@ https://vimeo.com/1135794841
 
 Stripchat Recorder:
 - يكتشف البث المباشر
-- يبدأ/يوقف التسجيل تلقائيًا
-- معالجة فيديو FFmpeg
-- إنشاء صور مصغرة
-- رفع إلى Google Drive
-- إدارة متعددة البث
-- تحكم ذكي بحجم الملف
+- يبدأ/يوقف التسجيل
+- معالجة FFmpeg
+- صور مصغرة
+- Google Drive
+- متعدد البث
+- تحكم بحجم الملف
 - PostgreSQL
 - نسخ احتياطي / استعادة
-- لوحة تحكم حديثة
+- لوحة حديثة
 
 **السعر:** 99 USDT  
-**تواصل:** t.me/mrishomy  
+**تواصل:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. جميع الحقوق محفوظة.
 
 ---
@@ -180,15 +180,15 @@ Stripchat Recorder:
 - Inicia/para gravação
 - FFmpeg
 - Miniaturas
-- Upload Google Drive
+- Google Drive
 - Multi-streamer
-- Controle por tamanho
+- Controle inteligente
 - PostgreSQL
 - Backup / restore
 - Dashboard moderno
 
 **Preço:** 99 USDT  
-**Contato:** t.me/mrishomy  
+**Contato:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. Todos os direitos reservados.
 
 ---
@@ -198,19 +198,19 @@ Stripchat Recorder:
 https://vimeo.com/1135794841
 
 Stripchat Recorder:
-- Rileva diretta
-- Avvia/stoppa registrazione
+- Rileva live
+- Avvia/ferma registrazione
 - FFmpeg
 - Miniature
 - Google Drive
 - Multi-streamer
-- Controllo intelligente dimensione
+- Controllo dimensione
 - PostgreSQL
 - Backup / ripristino
-- Dashboard moderna
+- Dashboard moderno
 
 **Prezzo:** 99 USDT  
-**Contatto:** t.me/mrishomy  
+**Contatto:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. Tutti i diritti riservati.
 
 ---
@@ -222,15 +222,15 @@ https://vimeo.com/1135794841
 Stripchat Recorder:
 - 自动检测直播
 - 开始/停止录制
-- FFmpeg 处理
-- 缩略图生成
-- 上传至 Google Drive
+- FFmpeg
+- 缩略图
+- Google Drive
 - 多主播支持
-- 智能文件大小控制
+- 文件大小控制
 - PostgreSQL
 - 备份/恢复
 - 现代仪表盘
 
 **价格:** 99 USDT  
-**联系方式:** t.me/mrishomy  
+**联系方式:** 👉 [Telegram — @mrishomy](https://t.me/mrishomy)  
 © 2025 ShowBox. 版权所有.
